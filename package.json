@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s035f2r",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0u",
+  "scripts": {
+    "start": "node init && vite",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
